@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block contents %}
+  <h2>Quartos Disponíveis</h2>
+  <p>Aqui estão os quartos disponíveis para reserva:</p>
+  <ul>
+    {% for room in available_rooms %}
+      <a href="#"><li>{{ room.room_number }} - Tipo: {{ room.room_type }} - Preço/H: ${{ room.hours_rate }}</li></a>
+    {% empty %}
+      <li>Nenhum quarto disponível no momento.</li>
+    {% endfor %}
+  </ul>
+{% endblock contents %}

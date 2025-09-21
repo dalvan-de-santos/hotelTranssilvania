@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block contents %}
+  <div class="dashboard">
+  <h2>Painel de Controle</h2>
+  <p>Bem-vindo ao painel de controle do hotel!</p>
+  <a href="{% url 'create_guest' %}" class="btn">Criar Hóspede</a>
+  <a href="{% url 'create_consumption' %}" class="btn">Criar Consumo</a>
+  <a href="{% url 'end_contract' %}" class="btn">Encerrar Contrato</a>
+</div>
+{% endblock %}

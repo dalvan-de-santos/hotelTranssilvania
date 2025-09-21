@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block contents %}
+    <header>
+        <h1>🏰 Hotel Transilvânia Manager</h1>
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Quartos & Suítes</a>
+            <a href="#">Reservas</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Onde até os monstros se sentem em casa!</h2>
+        <p>Gerencie seu hotel com estilo, eficiência e um toque de magia sombria.</p>
+        <div>
+            <a href="{% url 'painel' %}" class="btn">Entrar no sistema</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature">
+            <h3>🛏 Gestão de Quartos</h3>
+            <p>Controle total de disponibilidade, limpeza e manutenção.</p>
+        </div>
+        <div class="feature">
+            <h3>📅 Reservas Rápidas</h3>
+            <p>Interface intuitiva para check-in e check-out sem complicações.</p>
+        </div>
+        <div class="feature">
+            <h3>🧾 Relatórios Mágicos</h3>
+            <p>Estatísticas e finanças em um clique.</p>
+        </div>
+        <div class="feature">
+            <h3>🎭 Eventos Temáticos</h3>
+            <p>Organize festas e convenções sobrenaturais com facilidade.</p>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 Hotel Transilvânia Manager – Onde a hospitalidade é de arrepiar!
+    </footer>
+{% endblock contents %}

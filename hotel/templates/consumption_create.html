@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block contents %}
+  <h2>Create Consumption</h2>
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Create Consumption</button>
+  </form>
+{% endblock %}
